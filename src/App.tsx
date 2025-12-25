@@ -1,5 +1,6 @@
 import { useState } from "react"
 import IncreaseButton from "./components/IncreaseButton"
+import DecreaseButton from "./components/DecreaseButton"
 
 const App = () => {
   const [count, setCount] = useState(0)
@@ -8,10 +9,15 @@ const App = () => {
     setCount(prevCount => prevCount + 1)
   }
 
+  function onClickDecrease() {
+    setCount(prevCount => prevCount - 1)
+  }
+
   return (
     <div id="counter">
       <span>{count}</span>
       <IncreaseButton onClick={onClickIncrease}/>
+      <DecreaseButton onClick={onClickDecrease}/>
     </div>
   )
 }
