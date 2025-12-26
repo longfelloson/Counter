@@ -1,3 +1,7 @@
 #counter {
     flex-direction: column;
 }
+
+#counter span {
+    font-size: 100px;
+}
