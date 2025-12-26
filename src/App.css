@@ -1,5 +1,6 @@
 #counter {
     flex-direction: column;
+    gap: 20px;
 }
 
 #counter span {
