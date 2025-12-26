@@ -1,6 +1,7 @@
 import { useState } from "react"
-import IncreaseButton from "./components/IncreaseButton"
-import DecreaseButton from "./components/DecreaseButton"
+import IncreaseButton from "./components/buttons/IncreaseButton"
+import DecreaseButton from "./components/buttons/DecreaseButton"
+import "./components/buttons/buttons.css"
 
 const App = () => {
   const [count, setCount] = useState(0)
