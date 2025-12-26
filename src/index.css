@@ -11,3 +11,10 @@ body {
   width: 100%;
   place-items: center;
 }
+
+.unbounded {
+  font-family: "Unbounded", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}

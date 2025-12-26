@@ -17,7 +17,7 @@ const App = () => {
 
   return (
     <div id="counter">
-      <span>{count}</span>
+      <span className="unbounded">{count}</span>
       <div className="buttons">
         <IncreaseButton onClick={onClickIncrease}/>
         <DecreaseButton onClick={onClickDecrease}/>

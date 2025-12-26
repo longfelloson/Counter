@@ -1,6 +1,6 @@
 const IncreaseButton = ({ onClick }) => {
     return (
-        <button onClick={onClick} className="green">
+        <button onClick={onClick} className="green unbounded">
             Increase
         </button>
     )
